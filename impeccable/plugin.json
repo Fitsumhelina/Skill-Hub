@@ -1,0 +1,12 @@
+{
+  "name": "impeccable",
+  "description": "Frontend design, redesign, critique, audit, polish, and animation. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and design systems (DESIGN.md). Commands: new-work, shape, init, document, extract, critique, audit, polish, bolder, quieter, distill, harden, onboard, animate, colorize, typeset, layout, delight, overdrive, clarify, adapt, optimize, live, generate.",
+  "version": "1.0.0",
+  "author": {
+    "name": "pbakaus"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["frontend", "design", "ux", "ui", "accessibility", "animation", "typography", "color", "critique", "audit"],
+  "displayName": "Impeccable",
+  "category": "design"
+}

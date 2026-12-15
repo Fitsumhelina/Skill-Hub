@@ -1,0 +1,12 @@
+{
+  "name": "ponytail",
+  "description": "Lazy senior dev mode: the smallest complete change that works. Forces YAGNI, stdlib-first, one-line-over-fifty. Skills: ponytail (lazy mode), ponytail-review (diff review), ponytail-audit (repo audit), ponytail-debt (shortcut ledger), ponytail-gain (benchmark scoreboard), ponytail-help (reference card). Levels: lite, full (default), ultra.",
+  "version": "5.0.0",
+  "author": {
+    "name": "DietrichGebert"
+  },
+  "license": "MIT",
+  "keywords": ["lazy", "yagni", "minimal", "senior-dev", "code-review", "audit", "refactoring"],
+  "displayName": "Ponytail",
+  "category": "productivity"
+}
