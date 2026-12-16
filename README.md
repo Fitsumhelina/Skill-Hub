@@ -9,6 +9,17 @@
 
 ---
 
+## 📦 Skill Catalog
+
+| # | Skill | Category | Description | Platforms | Detail |
+|---|-------|----------|-------------|-----------|--------|
+| 1 | **[Graphify](skills/graphify.md)** | Code Analysis | Knowledge graphs, AST extraction, community detection, cross-project queries | All (CLI + skill) | [Details](skills/graphify.md) |
+| 2 | **[UI/UX Pro Max](skills/ui-ux-pro-max.md)** | Design | 50+ styles, 161 palettes, 57 font pairings, 99 UX guidelines, design systems | Antigravity, Cursor, Claude Code | [Details](skills/ui-ux-pro-max.md) |
+| 3 | **[Ponytail](skills/ponytail.md)** | Productivity | Lazy senior dev mode — minimal code, YAGNI, 53% less code | Antigravity, Cursor, Codex, OpenCode | [Details](skills/ponytail.md) |
+| 4 | **[Impeccable](skills/impeccable.md)** | Design | 27 commands, 4 modes, live browser preview, design system capture | Antigravity, Cursor, Claude Code | [Details](skills/impeccable.md) |
+
+---
+
 ## 📖 What is a Skill?
 
 A **skill** is a self-contained, reusable module that teaches an AI assistant how to perform a specific task or domain expertise. Think of it as a "plugin" for AI — it provides:
@@ -61,7 +72,7 @@ A **skill** is a self-contained, reusable module that teaches an AI assistant ho
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/Fitsumhelina/Skill-Hub-.git
+git clone https://github.com/Fitsumhelina/Skill-Hub.git
 cd Skill-Hub-
 
 # 2. Copy desired skill to your platform's skill directory
@@ -81,17 +92,6 @@ cp -r skills/ui-ux-pro-max ~/.gemini/config/plugins/
 # "ponytail review this PR"     → activates Ponytail
 # "impeccable critique this"    → activates Impeccable
 ```
-
----
-
-## 📦 Skill Catalog
-
-| # | Skill | Category | Description | Platforms | Detail |
-|---|-------|----------|-------------|-----------|--------|
-| 1 | **[Graphify](skills/graphify.md)** | Code Analysis | Knowledge graphs, AST extraction, community detection, cross-project queries | All (CLI + skill) | [Details](skills/graphify.md) |
-| 2 | **[UI/UX Pro Max](skills/ui-ux-pro-max.md)** | Design | 50+ styles, 161 palettes, 57 font pairings, 99 UX guidelines, design systems | Antigravity, Cursor, Claude Code | [Details](skills/ui-ux-pro-max.md) |
-| 3 | **[Ponytail](skills/ponytail.md)** | Productivity | Lazy senior dev mode — minimal code, YAGNI, 53% less code | Antigravity, Cursor, Codex, OpenCode | [Details](skills/ponytail.md) |
-| 4 | **[Impeccable](skills/impeccable.md)** | Design | 27 commands, 4 modes, live browser preview, design system capture | Antigravity, Cursor, Claude Code | [Details](skills/impeccable.md) |
 
 ---
 
@@ -289,7 +289,7 @@ This collection's curation & documentation: **MIT License**
 
 *Star ⭐ this repo if you find it useful!*
 
-[![GitHub Stars](https://img.shields.io/github/stars/Fitsumhelina/Skill-Hub-.svg?style=social)](https://github.com/Fitsumhelina/Skill-Hub-)
-[![GitHub Forks](https://img.shields.io/github/forks/Fitsumhelina/Skill-Hub-.svg?style=social)](https://github.com/Fitsumhelina/Skill-Hub-/fork)
+[![GitHub Stars](https://img.shields.io/github/stars/Fitsumhelina/Skill-Hub.svg?style=social)](https://github.com/Fitsumhelina/Skill-Hub)
+[![GitHub Forks](https://img.shields.io/github/forks/Fitsumhelina/Skill-Hub.svg?style=social)](https://github.com/Fitsumhelina/Skill-Hub/fork)
 
 </div>
