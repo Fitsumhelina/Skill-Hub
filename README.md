@@ -246,43 +246,6 @@ Platform-specific instructions...
 
 ---
 
-## 📄 License
-
-Individual skills retain their original licenses:
-
-| Skill | License | Source |
-|-------|---------|--------|
-| Graphify | MIT | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
-| UI/UX Pro Max | MIT | [ganavisk/...](https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public) |
-| Ponytail | MIT | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
-| Impeccable | Apache-2.0 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
-
-This collection's curation & documentation: **MIT License**
-
----
-
-## 🙏 Acknowledgments
-
-| Author | Skill | Contribution |
-|--------|-------|--------------|
-| **Graphify Labs** | Graphify | Knowledge graph innovation |
-| **nextlevelbuilder** | UI/UX Pro Max | Comprehensive design intelligence |
-| **DietrichGebert** | Ponytail | Lazy senior dev philosophy |
-| **pbakaus** | Impeccable | Frontend design craftsmanship |
-
----
-
-## 📞 Support & Links
-
-| Skill | Issues | Documentation |
-|-------|--------|---------------|
-| Graphify | [Issues](https://github.com/Graphify-Labs/graphify/issues) | [graphify.style](https://graphify.style) |
-| UI/UX Pro Max | [Issues](https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public/issues) | [Repo](https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public) |
-| Ponytail | [Issues](https://github.com/DietrichGebert/ponytail/issues) | [Repo](https://github.com/DietrichGebert/ponytail) |
-| Impeccable | [Issues](https://github.com/pbakaus/impeccable/issues) | [impeccable.style](https://impeccable.style) |
-
----
-
 <div align="center">
 
 **Made with ❤️ for the AI-assisted development community**
