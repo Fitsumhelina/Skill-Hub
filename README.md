@@ -84,272 +84,14 @@ cp -r skills/ui-ux-pro-max ~/.gemini/config/plugins/
 
 ---
 
-## 📦 Available Skills
+## 📦 Skill Catalog
 
-| # | Skill | Category | Description | Platforms | Original Repo |
-|---|-------|----------|-------------|-----------|---------------|
-| 1 | **[Graphify](#-1-graphify)** | Code Analysis | Knowledge graphs, AST extraction, community detection, cross-project queries | All (CLI + skill) | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
-| 2 | **[UI/UX Pro Max](#-2-uiux-pro-max)** | Design | 50+ styles, 161 palettes, 57 font pairings, 99 UX guidelines, design systems | Antigravity, Cursor, Claude Code | [ganavisk/nextlevelbuilder-ui-ux-pro-max](https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public) |
-| 3 | **[Ponytail](#-3-ponytail)** | Productivity | Lazy senior dev mode — minimal code, YAGNI, 53% less code | Antigravity, Cursor, Codex, OpenCode | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
-| 4 | **[Impeccable](#-4-impeccable)** | Design | 27 commands, 4 modes, live browser preview, design system capture | Antigravity, Cursor, Claude Code | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
-
----
-
-## 🔍 Skill Details
-
----
-
-### 1. Graphify
-
-**Turn any codebase into a queryable knowledge graph with community detection.**
-
-#### What It Does
-- **AST extraction** for 20+ languages (free, no LLM required)
-- **Semantic extraction** for docs, papers, images (with Gemini API)
-- **Community detection** surfaces cross-file connections you wouldn't think to ask about
-- **Interactive HTML visualization** + GraphRAG-ready JSON export
-- **Exports**: Obsidian vault, Neo4j, FalkorDB, SVG, GraphML, Mermaid
-
-#### Key Features
-| Feature | Description |
-|---------|-------------|
-| `/graphify .` | Full pipeline on current directory |
-| `/graphify query "..."` | Natural language queries on graph |
-| `/graphify path "A" "B"` | Shortest path between concepts |
-| `/graphify explain "Node"` | Plain-language explanations |
-| `--update` | Incremental updates (no rebuild) |
-| `--mode deep` | Thorough extraction |
-
-#### Installation
-
-**Antigravity (Builtin):**
-```bash
-# Already available if using Antigravity
-/graphify .
-```
-
-**CLI (All Platforms):**
-```bash
-# Install CLI
-uv tool install graphifyy
-
-# Install skill for your platform
-graphify claude install      # → CLAUDE.md + hooks
-graphify codex install       # → AGENTS.md
-graphify opencode install    # → AGENTS.md + plugin
-graphify gemini install      # → GEMINI.md + hooks
-graphify cursor install      # → .cursor/rules/graphify.mdc
-graphify kilo install        # → .kilo/skills/ + AGENTS.md
-graphify aider install       # → AGENTS.md
-graphify copilot install     # → ~/.copilot/skills/
-graphify vscode install      # → VS Code Copilot Chat
-```
-
-**Manual (Any Platform):**
-```bash
-# Copy skill folder to your platform's skill directory
-cp -r skills/graphify ~/.gemini/antigravity-cli/builtin/skills/  # Antigravity
-cp -r skills/graphify .cursor/rules/                              # Cursor
-cp -r skills/graphify .claude/skills/                             # Claude Code
-```
-
-#### Resources
-- **Original Repo:** https://github.com/Graphify-Labs/graphify
-- **Documentation:** https://graphify.style
-- **CLI Reference:** `graphify --help`
-
----
-
-### 2. UI/UX Pro Max
-
-**Comprehensive design intelligence: 50+ styles, 161 color palettes, 57 font pairings, 99 UX guidelines, 25 chart types across 10 stacks.**
-
-#### What It Does
-- **Design system generation** with reasoning rules
-- **Style/color/typography recommendations** by product type
-- **Component design** (buttons, modals, forms, tables, charts)
-- **UX review**: accessibility, animation, layout, performance
-- **Stack-specific guidance** (React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui)
-
-#### Sub-Skills (9)
-| Skill | Purpose |
-|-------|---------|
-| `ui-ux-pro-max` | Main design intelligence hub |
-| `banner-design` | Social media, ads, heroes, print |
-| `brand` | Voice, visual identity, assets |
-| `design` | Logo, CIP, mockups, slides |
-| `design-system` | Token architecture, components |
-| `slides` | HTML presentations with Chart.js |
-| `ui-styling` | shadcn/ui, Tailwind, Radix components |
-
-#### Installation
-
-**Antigravity:**
-```bash
-cp -r skills/ui-ux-pro-max ~/.gemini/config/plugins/
-# Auto-triggers on design tasks
-```
-
-**Cursor:**
-```bash
-cp -r skills/ui-ux-pro-max .cursor/rules/
-```
-
-**Claude Code:**
-```bash
-cp -r skills/ui-ux-pro-max .claude/skills/
-```
-
-**Manual CLI Usage (Antigravity):**
-```bash
-python3 ~/.gemini/config/plugins/ui-ux-pro-max/scripts/search.py "saas dashboard" --design-system -p "MyApp"
-python3 .../search.py "minimalism dark" --domain style
-python3 .../search.py "fintech colors" --domain color
-```
-
-#### Natural Language Triggers
-- "design a landing page for a fintech app"
-- "what style fits a wellness app?"
-- "recommend colors for dark mode developer tool"
-- "review this page for accessibility"
-- "design a pricing card with glassmorphism"
-
-#### Resources
-- **Original Repo:** https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public
-- **Author:** nextlevelbuilder
-
----
-
-### 3. Ponytail
-
-**Lazy senior dev mode: the smallest complete change that works. YAGNI, stdlib-first, one-line-over-fifty.**
-
-#### What It Does
-- Forces minimal, correct solutions
-- Names what was skipped and risks
-- Three levels: **lite**, **full** (default), **ultra**
-- **Benchmark**: 53% less code, 45% fewer tokens, 26% less cost, 41% faster
-
-#### Sub-Skills (6)
-| Skill | Trigger | Purpose |
-|-------|---------|---------|
-| `ponytail` | `/ponytail` | Lazy mode itself |
-| `ponytail-review` | `/ponytail-review` | Diff/PR review |
-| `ponytail-audit` | `/ponytail-audit` | Whole repo audit |
-| `ponytail-debt` | `/ponytail-debt` | Shortcut debt ledger |
-| `ponytail-gain` | `/ponytail-gain` | Benchmark scoreboard |
-| `ponytail-help` | `/ponytail-help` | Quick reference |
-
-#### Installation
-
-**Antigravity:**
-```bash
-cp -r skills/ponytail ~/.gemini/config/plugins/
-/ponytail              # Enable full mode
-/ponytail lite         # Build asked, name smaller option
-/ponytail ultra        # Question request before building
-/ponytail off          # Disable
-```
-
-**Cursor / Codex / OpenCode / Claude Code:**
-```bash
-cp -r skills/ponytail .cursor/rules/      # Cursor
-cp -r skills/ponytail .claude/skills/     # Claude Code
-# Codex/OpenCode: use slash commands or $ponytail:ponytail syntax
-```
-
-#### Usage
-```bash
-# Review & audit
-/ponytail-review       # Review diff/PR
-/ponytail-audit        # Audit entire repo
-/ponytail-debt         # List shortcut: comments
-/ponytail-gain         # Show benchmark stats
-
-# Natural language
-"ponytail review this PR"
-"audit this codebase with ponytail"
-"be lazy and build a login form"
-```
-
-#### Shortcut Convention
-```python
-# Mark deliberate shortcuts
-shortcut: <ceiling>, <upgrade trigger>
-# Example:
-shortcut: in-memory cache, replace with Redis when >10k users
-```
-
-#### Resources
-- **Original Repo:** https://github.com/DietrichGebert/ponytail
-- **Author:** DietrichGebert
-- **Benchmark:** 39 tasks × 5 runs, Opus 5.5
-
----
-
-### 4. Impeccable
-
-**Frontend design, redesign, critique, audit, polish, animation. 27 commands, 4 modes, live browser preview, design system capture.**
-
-#### What It Does
-- **Complete design workflows**: shape → new-work → polish
-- **Four modes**: Persuade, Operate, Read, Experience
-- **27 commands** for every design phase
-- **Live browser preview**, screenshot, visual picking
-- **Design system capture** (DESIGN.md) and token extraction
-
-#### Commands by Phase
-| Phase | Commands |
-|-------|----------|
-| **Plan** | `shape`, `init` |
-| **Create** | `new-work`, `new-work-comp`, `new-work-world` |
-| **Review** | `critique`, `audit`, `polish` |
-| **Amplitude** | `bolder`, `quieter`, `distill`, `overdrive` |
-| **Craft** | `animate`, `typeset`, `layout`, `colorize`, `clarify` |
-| **Production** | `harden`, `onboard`, `adapt`, `optimize` |
-| **Live** | `live`, `generate`, `document`, `extract` |
-
-#### Modes
-| Mode | For | Focus |
-|------|-----|-------|
-| **Persuade** | Landing, marketing, pricing | Conversion, bold POV |
-| **Operate** | Apps, dashboards, tools | Scanability, consistency |
-| **Read** | Docs, articles | Comprehension, structure |
-| **Experience** | Portfolios, showcases | Artifact-led, chrome recedes |
-
-#### Installation
-
-**Antigravity:**
-```bash
-cp -r skills/impeccable ~/.gemini/config/plugins/
-# Auto-triggers on frontend design tasks
-```
-
-**Cursor / Claude Code:**
-```bash
-cp -r skills/impeccable .cursor/rules/      # Cursor
-cp -r skills/impeccable .claude/skills/     # Claude Code
-```
-
-**CLI Usage:**
-```bash
-~/.gemini/config/plugins/impeccable/scripts/impeccable context
-~/.gemini/config/plugins/impeccable/scripts/impeccable critique
-~/.gemini/config/plugins/impeccable/scripts/impeccable shape
-```
-
-#### Natural Language Triggers
-- "impeccable critique this dashboard"
-- "impeccable shape a landing page"
-- "impeccable animate this button"
-- "impeccable bolder/quieter/distill this design"
-- "impeccable harden this form"
-- "impeccable onboard this flow"
-
-#### Resources
-- **Original Repo:** https://github.com/pbakaus/impeccable
-- **Author:** pbakaus
-- **Documentation:** https://impeccable.style
+| # | Skill | Category | Description | Platforms | Detail |
+|---|-------|----------|-------------|-----------|--------|
+| 1 | **[Graphify](skills/graphify.md)** | Code Analysis | Knowledge graphs, AST extraction, community detection, cross-project queries | All (CLI + skill) | [Details](skills/graphify.md) |
+| 2 | **[UI/UX Pro Max](skills/ui-ux-pro-max.md)** | Design | 50+ styles, 161 palettes, 57 font pairings, 99 UX guidelines, design systems | Antigravity, Cursor, Claude Code | [Details](skills/ui-ux-pro-max.md) |
+| 3 | **[Ponytail](skills/ponytail.md)** | Productivity | Lazy senior dev mode — minimal code, YAGNI, 53% less code | Antigravity, Cursor, Codex, OpenCode | [Details](skills/ponytail.md) |
+| 4 | **[Impeccable](skills/impeccable.md)** | Design | 27 commands, 4 modes, live browser preview, design system capture | Antigravity, Cursor, Claude Code | [Details](skills/impeccable.md) |
 
 ---
 
@@ -457,39 +199,50 @@ skills/your-skill/
 └── README.md          # Skill-specific docs (optional)
 ```
 
-### SKILL.md Template
+### Adding a New Skill
 
-```markdown
----
-name: your-skill
-description: "One-line description. Triggers: 'keyword1', 'keyword2'"
-license: MIT
----
-
-# Your Skill Name
-
-## When to Use
-- Trigger phrases that activate this skill
-- Domain-specific use cases
-
-## Commands / Features
-- Feature 1
-- Feature 2
-
-## Installation
-Platform-specific instructions...
-```
-
-### Submission Process
-
-1. Fork this repository
-2. Add skill to `skills/your-skill/`
-3. Update this README with your skill's entry
-4. Submit PR with:
+1. **Fork this repository**
+2. **Create skill folder** at `skills/your-skill-name/`
+3. **Add skill detail file** at `skills/your-skill-name.md` (use template below)
+4. **Update catalog table** in this README
+5. **Submit PR** with:
    - Skill name & category
    - Original repo link (if external)
    - Platforms tested
    - Example triggers
+
+### Skill Detail Template
+
+Create `skills/your-skill-name.md`:
+
+```markdown
+# 🎯 Your Skill Name
+
+**One-line tagline describing what it does.**
+
+## Overview
+What it does, key value proposition.
+
+## What It Does
+- Feature 1
+- Feature 2
+
+## Key Features / Sub-Skills
+| Feature | Description |
+|---------|-------------|
+
+## Installation
+Platform-specific instructions...
+
+## Natural Language Triggers
+- "trigger phrase 1"
+- "trigger phrase 2"
+
+## Resources
+- **Original Repo:** https://github.com/...
+- **Author:** ...
+- **License:** ...
+```
 
 ---
 
