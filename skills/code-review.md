@@ -53,4 +53,13 @@ cp -r code-review .claude/skills/
 ## Resources
 - **Original Repo:** https://github.com/phuryn/product-engineering
 - **Reference Catalog:** [skills/code-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/code-review)
-- **License:** Check reference repository
+
+## License
+**Check reference repository** — See [phuryn/product-engineering](https://github.com/phuryn/product-engineering) for details.
+
+## Acknowledgments
+- **phuryn** — Product engineering practices
+
+## Support & Links
+- **Reference Catalog:** https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md
+- **Repository:** https://github.com/phuryn/product-engineering

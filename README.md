@@ -31,7 +31,7 @@
 | 16 | **[Security and Hardening](skills/security-and-hardening.md)** | Security | Identifies vulnerabilities, secure input/auth/data, builds security in | All | [Details](skills/security-and-hardening.md) |
 | 17 | **[Docker Expert](skills/docker-expert.md)** | DevOps | Container optimization, hardening, deployment config, image practices | All | [Details](skills/docker-expert.md) |
 | 18 | **[Git Workflow](skills/git-workflow.md)** | Collaboration | Branching strategies, PR workflows, release management, team processes | All | [Details](skills/git-workflow.md) |
-| 18 | **[Documentation Generation](skills/documentation-generation-doc-generate.md)** | Documentation | Generates API, architecture, user docs from code/tests, validates examples | All | [Details](skills/documentation-generation-doc-generate.md) |
+| 19 | **[Documentation Generation](skills/documentation-generation-doc-generate.md)** | Documentation | Generates API, architecture, user docs from code/tests, validates examples | All | [Details](skills/documentation-generation-doc-generate.md) |
 
 ---
 
@@ -258,63 +258,6 @@ Platform-specific instructions...
 - **Author:** ...
 - **License:** ...
 ```
-
----
-
-## 📄 License
-
-Individual skills retain their original licenses:
-
-| Skill | License | Source |
-|-------|---------|--------|
-| Graphify | MIT | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
-| UI/UX Pro Max | MIT | [ganavisk/...](https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public) |
-| Ponytail | MIT | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
-| Impeccable | Apache-2.0 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
-| Brainstorming | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Writing Plans | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Architecture | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Backend Architect | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| API Design Principles | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Database Design | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Laravel Expert | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Design It | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Test-Driven Development | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Systematic Debugging | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Code Review | Check reference | [phuryn/product-engineering](https://github.com/phuryn/product-engineering) |
-| Security and Hardening | Check reference | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) |
-| Docker Expert | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| Git Workflow | Check reference | [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) |
-| Documentation Generation | Check reference | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-
-This collection's curation & documentation: **MIT License**
-
----
-
-## 🙏 Acknowledgments
-
-| Author | Skill | Contribution |
-|--------|-------|--------------|
-| **Graphify Labs** | Graphify | Knowledge graph innovation |
-| **nextlevelbuilder** | UI/UX Pro Max | Comprehensive design intelligence |
-| **DietrichGebert** | Ponytail | Lazy senior dev philosophy |
-| **pbakaus** | Impeccable | Frontend design craftsmanship |
-| **sickn33** | 11 skills | Agentic Awesome Skills catalog |
-| **phuryn** | Code Review | Product engineering practices |
-| **addyosmani** | Security & Hardening | Agent skills collection |
-| **BagelHole** | Git Workflow | DevOps security agent skills |
-
----
-
-## 📞 Support & Links
-
-| Skill | Issues | Documentation |
-|-------|--------|---------------|
-| Graphify | [Issues](https://github.com/Graphify-Labs/graphify/issues) | [graphify.style](https://graphify.style) |
-| UI/UX Pro Max | [Issues](https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public/issues) | [Repo](https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public) |
-| Ponytail | [Issues](https://github.com/DietrichGebert/ponytail/issues) | [Repo](https://github.com/DietrichGebert/ponytail) |
-| Impeccable | [Issues](https://github.com/pbakaus/impeccable/issues) | [impeccable.style](https://impeccable.style) |
-| Agentic Awesome Skills | [Catalog](https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md) | [Repo](https://github.com/sickn33/agentic-awesome-skills) |
 
 ---
 

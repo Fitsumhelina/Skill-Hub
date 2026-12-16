@@ -69,4 +69,14 @@ cp -r skills/impeccable .claude/skills/     # Claude Code
 - **Original Repo:** https://github.com/pbakaus/impeccable
 - **Author:** pbakaus
 - **Documentation:** https://impeccable.style
-- **License:** Apache-2.0
+
+## License
+**Apache-2.0 License** — See [pbakaus/impeccable](https://github.com/pbakaus/impeccable) for details.
+
+## Acknowledgments
+- **pbakaus** — Frontend design craftsmanship
+
+## Support & Links
+- **Issues:** https://github.com/pbakaus/impeccable/issues
+- **Documentation:** https://impeccable.style
+- **Repository:** https://github.com/pbakaus/impeccable

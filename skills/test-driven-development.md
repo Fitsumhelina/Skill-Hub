@@ -48,4 +48,13 @@ cp -r test-driven-development .claude/skills/
 ## Resources
 - **Original Repo:** https://github.com/sickn33/agentic-awesome-skills
 - **Skill File:** [skills/test-driven-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/test-driven-development)
-- **License:** Check reference repository
+
+## License
+**Check reference repository** — See [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) for details.
+
+## Acknowledgments
+- **sickn33** — Agentic Awesome Skills catalog
+
+## Support & Links
+- **Reference Catalog:** https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md
+- **Repository:** https://github.com/sickn33/agentic-awesome-skills

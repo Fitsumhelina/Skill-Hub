@@ -53,4 +53,13 @@ cp -r security-and-hardening .claude/skills/
 ## Resources
 - **Original Repo:** https://github.com/addyosmani/agent-skills
 - **Reference Catalog:** [skills/security-and-hardening/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/security-and-hardening)
-- **License:** Check reference repository
+
+## License
+**Check reference repository** — See [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) for details.
+
+## Acknowledgments
+- **addyosmani** — Agent skills collection
+
+## Support & Links
+- **Reference Catalog:** https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md
+- **Original Repository:** https://github.com/addyosmani/agent-skills

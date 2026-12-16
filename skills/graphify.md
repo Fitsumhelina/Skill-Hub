@@ -70,4 +70,14 @@ cp -r graphify/skills/graphify .claude/skills/                             # Cla
 - **Original Repo:** https://github.com/Graphify-Labs/graphify
 - **Documentation:** https://graphify.style
 - **CLI Reference:** `graphify --help`
-- **License:** MIT
+
+## License
+**MIT License** — See [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) for details.
+
+## Acknowledgments
+- **Graphify Labs** — Knowledge graph innovation
+
+## Support & Links
+- **Issues:** https://github.com/Graphify-Labs/graphify/issues
+- **Documentation:** https://graphify.style
+- **Repository:** https://github.com/Graphify-Labs/graphify

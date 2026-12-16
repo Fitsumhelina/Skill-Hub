@@ -82,4 +82,13 @@ shortcut: in-memory cache, replace with Redis when >10k users
 - **Original Repo:** https://github.com/DietrichGebert/ponytail
 - **Author:** DietrichGebert
 - **Benchmark:** 39 tasks × 5 runs, Opus 5.5
-- **License:** MIT
+
+## License
+**MIT License** — See [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) for details.
+
+## Acknowledgments
+- **DietrichGebert** — Lazy senior dev philosophy
+
+## Support & Links
+- **Issues:** https://github.com/DietrichGebert/ponytail/issues
+- **Repository:** https://github.com/DietrichGebert/ponytail

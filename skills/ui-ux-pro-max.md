@@ -72,4 +72,13 @@ python3 .../search.py "accessibility animation" --domain ux
 ## Resources
 - **Original Repo:** https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public
 - **Author:** nextlevelbuilder
-- **License:** MIT
+
+## License
+**MIT License** — See [ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public](https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public) for details.
+
+## Acknowledgments
+- **nextlevelbuilder** — Comprehensive design intelligence
+
+## Support & Links
+- **Issues:** https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public/issues
+- **Repository:** https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public
